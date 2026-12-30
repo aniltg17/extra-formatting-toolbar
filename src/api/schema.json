@@ -1,0 +1,14 @@
+[
+  {
+    "namespace": "formatToolbar",
+    "functions": [
+      {
+        "name": "start",
+        "type": "function",
+        "async": true,
+        "description": "Adds the toolbar to every open and future compose window.",
+        "parameters": []
+      }
+    ]
+  }
+]
