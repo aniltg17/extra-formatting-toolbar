@@ -2,11 +2,17 @@
 
 A Thunderbird add-on that puts a second formatting toolbar in the compose window.
 
+![Thunderbird compose window with the extra formatting toolbar below the built-in one, above a message with colored, highlighted and struck-through text and a table](docs/toolbar.png)
+
 - Fonts (common ones first, then everything installed), exact sizes, text color, highlight
 - Strikethrough, superscript, subscript, change case
 - Alignment, line spacing
 - Tables, horizontal lines, inline code, code blocks
 - Copy formatting, clear formatting
+
+The font menu shows each font in its own style:
+
+![The font menu open, listing installed fonts](docs/font-menu.png)
 
 Requires Thunderbird 128 or later. Tested on Thunderbird 140 ESR.
 
